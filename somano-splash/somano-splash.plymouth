@@ -1,12 +1,11 @@
-
 [Plymouth Theme]
 Name=Somano Splash
-Description=A theme for Somano, forked from the Spinner theme. (jimmac was the creator of the original.)
+Description=A theme for Somano, forked from the Spinner theme. (jimmac was the creator of the original)
 ModuleName=two-step
 
 [two-step]
-Font=IBM Plex Mono 12
-TitleFont=IBM Plex Mono Light 28
+Font=IBM Plex Sans 12
+TitleFont=IBM Plex Sans Light 28
 ImageDir=/usr/share/plymouth/themes/somano-splash
 DialogHorizontalAlignment=.5
 DialogVerticalAlignment=.382
@@ -37,19 +36,19 @@ UseEndAnimation=false
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
-Title=Installing Updates..
-SubTitle=Keep your PC on for this action.
+Title=Installing Updates
+SubTitle=Keep the computer powered on during the update
 
 [system-upgrade]
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
-Title=Upgrading System..
-SubTitle=Keep your PC on for this action.
+Title=Upgrading System
+SubTitle=Keep the computer powered on during the upgrade
 
 [firmware-upgrade]
 SuppressMessages=true
 ProgressBarShowPercentComplete=true
 UseProgressBar=true
-Title=Upgrading Firmware..
-SubTitle=Keep your PC on for this action.
+Title=Upgrading Firmware
+SubTitle=Keep the computer powered on during the upgrade
